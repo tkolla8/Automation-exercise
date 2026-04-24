@@ -1,0 +1,23 @@
+{
+  "name": "automation-exercise",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tkolla8/Automation-exercise.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tkolla8/Automation-exercise/issues"
+  },
+  "homepage": "https://github.com/tkolla8/Automation-exercise#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  }
+}
